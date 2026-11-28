@@ -1,0 +1,22 @@
+{
+  "wheel_id": 992,
+  "structure": "umbrella",
+  "slug": "thechildcarenearme-108",
+  "project": "childcare-centres-australia-local-options-compared-1eb116e3d082",
+  "parent_t1_ref": "thechildcarenearme-153",
+  "node_role": "feeder",
+  "money_target": "thechildcarenearme.com.au",
+  "primary_kw": "childcare centres australia local options compared",
+  "intended_url": "https://aumedia.neocities.org/childcare-centres-australia-local-options-compared-1eb116e3d082/",
+  "tier": "T2",
+  "writeback_nonce": "61ae9b54b0e89834",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/thechildcarenearme-153/",
+      "anchor": "childcare centres australia beginner guide explained",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
